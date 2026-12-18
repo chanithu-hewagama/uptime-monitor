@@ -1,5 +1,18 @@
 [
   {
+    "timestamp": "2026-12-18T19:59:24.865Z",
+    "results": [
+      {
+        "name": "My Custom Domain (HTTPS)",
+        "url": "https://example.com/",
+        "port": 443,
+        "up": true,
+        "responseTime": 79,
+        "timestamp": "2026-12-18T19:59:24.864Z"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-18T15:27:21.030Z",
     "results": [
       {
@@ -1283,19 +1296,6 @@
         "up": true,
         "responseTime": 68,
         "timestamp": "2026-11-12T18:52:27.200Z"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-11-12T11:05:40.029Z",
-    "results": [
-      {
-        "name": "My Custom Domain (HTTPS)",
-        "url": "https://example.com/",
-        "port": 443,
-        "up": true,
-        "responseTime": 70,
-        "timestamp": "2026-11-12T11:05:40.028Z"
       }
     ]
   }
